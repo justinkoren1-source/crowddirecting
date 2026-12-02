@@ -24,6 +24,94 @@ export const categories = [
 
 export const posts: Post[] = [
   {
+    slug: 'year-in-review-content-ideas',
+    title: 'Year in Review Content Ideas Your Audience Helps Make',
+    excerpt:
+      'Year in review content ideas for creators: eight recap formats that give your audience a say, from fan-voted awards to choosing your first post of the new year.',
+    category: 'CrowdDirecting 101',
+    author: 'The MultiMuse Team',
+    date: 'December 2, 2026',
+    readTime: '6 min read',
+    featured: false,
+    image: 'violet-blue',
+    body: `
+<p>Recap season has arrived. Apple Music Replay landed on November 30, YouTube began rolling out its <a href="https://blog.youtube/news-and-events/youtube-recap-2026/">2026 Recap</a> on December 1, and <a href="https://www.yahoo.com/entertainment/music/articles/spotify-wrapped-2026-officially-see-122528378.html">Spotify Wrapped followed on December 2</a>. For the next few weeks, feeds will be full of people sharing what they watched and listened to this year.</p>
+<p>That makes it a good moment for creators to post a recap of their own. If you are looking for year in review content ideas, this guide has eight of them, and each one gives your audience something to do besides watch.</p>
+
+<h2>Why recaps work, and what changed this year</h2>
+<p>Wrapped spreads every December for a simple reason: it is about the listener, not about Spotify. People share it because it says something about them.</p>
+<p>This year's recaps go a step further and ask people to take part. According to <a href="https://blog.youtube/news-and-events/youtube-recap-2026/">YouTube's announcement</a>, its Recap now includes scratch-off trivia with three questions about what you watched, and it shows your top fan status if you are among a creator's top 5,000 fans or an early subscriber. Spotify's version, <a href="https://www.yahoo.com/entertainment/music/articles/spotify-wrapped-2026-officially-see-122528378.html">as reported by Yahoo</a>, has listeners dig through a crate to find their number one album and open packs of artist trading cards.</p>
+<p>The lesson for creators: <strong>the best recaps are no longer slideshows. They give people something to do.</strong></p>
+
+<h2>What most year in review content ideas miss</h2>
+<p>Search for recap ideas and you will find the same list everywhere: your top nine posts, a month-by-month montage, lessons learned, your stats. These are fine formats. But every one of them is your year, told from your side.</p>
+<p>Your followers were there too. They watched, commented, argued and came back. A recap that leaves them out misses the most shareable part.</p>
+<p>Two small shifts fix that:</p>
+<ul>
+<li><strong>Let your audience help decide what goes in the recap.</strong> They will watch it to see whether their pick made it.</li>
+<li><strong>Use the recap to open next year.</strong> A look back that ends with a choice gives people a reason to return in January.</li>
+</ul>
+
+<h2>Year in review content ideas that give your audience a part</h2>
+
+<h3>1. Fan-voted awards</h3>
+<p>Pick a handful of categories: best video, funniest moment, biggest fail, most rewatched. Shortlist two to four nominees for each, let your followers vote, and announce the winners as your recap. An awards night costs nothing, and it gives everyone a reason to rewatch your best work.</p>
+
+<h3>2. The "you decided" recap</h3>
+<p>Look back at every decision your audience made for you this year: the name they chose, the trip they sent you on, the video they asked for. Show what came of each one. If the list is short, that is useful to know, and a good reason to ask more often next year.</p>
+
+<h3>3. Guess the number</h3>
+<p>Before you reveal your stats, ask people to predict them. Which video was watched most? Which month was your busiest? How many times did you post? Then reveal the answers. It is the creator version of the trivia cards in this year's YouTube Recap.</p>
+
+<h3>4. Pick the cover</h3>
+<p>Choose two or three photos that could sum up your year, and let followers decide which one leads the recap. It is a small decision, but people notice when their choice ends up at the top of your grid.</p>
+
+<h3>5. Best comments of the year</h3>
+<p>Build a recap from your audience's words instead of your own. Read out the comments that made you laugh, changed your mind or started a running joke, and credit the people who wrote them.</p>
+
+<h3>6. The do-over</h3>
+<p>Shortlist three things you would redo: the recipe that flopped, the video you rushed, the project you abandoned. Let your audience pick the one you try again in January. Showing what went wrong is more interesting than a highlight reel, and it sets up your next post.</p>
+
+<h3>7. Keep, change or drop</h3>
+<p>Put your recurring formats to a vote. Which series should come back next year, which needs a rethink, and which has run its course? Only include formats you are willing to act on. If you are planning a new one, our <a href="/articles/content-series-ideas">content series ideas</a> can help.</p>
+
+<h3>8. The first post of the new year</h3>
+<p>End your recap with a choice: two or three options for your first project of 2027. Open January with the winner and say who chose it. Your recap stops being a full stop and becomes the start of something.</p>
+
+<h2>How to run a recap vote people finish</h2>
+<ul>
+<li><strong>Shortlist it yourself.</strong> "What was my best video?" gets silence. Three named nominees get answers.</li>
+<li><strong>Keep it to two to four options.</strong> Enough for a real choice, few enough to decide in seconds.</li>
+<li><strong>Show the options.</strong> A photo or a short clip of each nominee jogs the memory far better than a title.</li>
+<li><strong>Set a deadline.</strong> Close the vote before you make the recap, so the results can shape it.</li>
+<li><strong>Close the loop.</strong> Announce what won and thank the people who voted. This is the step that brings them back next time.</li>
+<li><strong>Do not lead with your numbers.</strong> Follower counts mean more to you than to your audience. Lead with what you made together.</li>
+</ul>
+<p>You do not need to post on New Year's Eve. Collect votes in mid-December, then publish the recap in the quiet days between the holidays or in the first week of January. For more on asking in a way that gets answers, see our list of <a href="/articles/instagram-poll-ideas">Instagram poll ideas that actually change something</a>.</p>
+
+<h2>Where CrowdDirecting fits</h2>
+<p>Every idea above has the same shape: you frame a decision, your audience makes the call, and you follow through. That shape has a name.</p>
+<p>CrowdDirecting is a new creative format where audiences don't just consume — they help direct what happens next.</p>
+<p>The creator remains the director — the crowd becomes part of the creative energy. You choose the categories, the nominees and the options for next year. Your audience makes one call inside the frame you set.</p>
+<p>On <a href="https://multimuse.com">MultiMuse</a>, that decision is the post itself. You post a CrowdCall — your audience CrowdDirects it. Each option can be a photo or a video, which suits awards and cover picks. The vote runs on a timed countdown, people can add their take alongside their vote, and the result is revealed when the vote closes and stays up, so it becomes part of your record of the year. You can share a CrowdCall as a link, and people can vote on the web without downloading the app. MultiMuse is free on the App Store and Google Play.</p>
+<p>For more formats built on the same idea, see <a href="/articles/interactive-content-ideas">15 interactive content ideas that turn followers into participants</a>.</p>
+
+<h2>Frequently asked questions</h2>
+
+<h3>What is year in review content?</h3>
+<p>Year in review content is a post, video or series that looks back over the past twelve months. For creators, it usually covers highlights, favourite work, lessons learned and plans for the year ahead.</p>
+
+<h3>When should I post my year in review?</h3>
+<p>Any time from mid-December to early January works. Many creators post between the holidays, when people have more time to watch. If your recap includes an audience vote, open the vote a week or two earlier so the results are ready.</p>
+
+<h3>What should a creator's year in review include?</h3>
+<p>Include a few highlights, at least one thing that did not go to plan, and a look at what is coming next. Giving your audience a part, such as voting on the best moment or choosing your first project of the new year, gives them a reason to watch and to come back.</p>
+
+<h3>Can I make a year in review with a small following?</h3>
+<p>Yes. A recap does not depend on big numbers. A small audience often knows your work well, which makes awards, favourite comments and next-year votes feel more personal. Focus on moments and decisions instead of statistics.</p>
+    `,
+  },
+  {
     slug: 'content-series-ideas',
     title: 'Content Series Ideas Your Audience Will Come Back For',
     excerpt:
