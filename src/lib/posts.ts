@@ -24,6 +24,93 @@ export const categories = [
 
 export const posts: Post[] = [
   {
+    slug: 'interactive-story-ideas',
+    title: 'Interactive Story Ideas: Let Your Audience Pick the Plot',
+    excerpt:
+      'Interactive story ideas for creators: eight story formats where your audience votes on the plot, plus how to plan each turn and write an ending that lands.',
+    category: 'CrowdDirecting 101',
+    author: 'The MultiMuse Team',
+    date: 'December 9, 2026',
+    readTime: '6 min read',
+    featured: false,
+    image: 'pink-violet',
+    body: `
+<p>This month, <a href="https://variety.com/2026/digital/news/interactive-animated-feature-replica-first-trailer-1236966484/">Variety shared the first trailer for Replica</a>, an animated feature film with an unusual twist: the people in the cinema decide how it goes. Viewers vote on the main character's choices through an app on their phones, and the combined votes in the room choose which way the story branches and how it ends.</p>
+<p>A cinema full of strangers steering one film is a big production. The idea behind it is small enough for any creator to borrow. This guide has eight interactive story ideas you can run with a phone and a few followers, plus the planning steps most guides leave out.</p>
+
+<h2>Why audience-steered stories are showing up everywhere</h2>
+<p>Replica is the clearest example this week, but it is not the only one. Its studio describes the voting app as the audience's <a href="https://variety.com/2026/digital/news/interactive-animated-feature-replica-first-trailer-1236966484/">"remote control of destiny"</a>. In gaming, <a href="https://worthplaying.com/article/2026/11/17/news/151457-the-game-awards-2026-nominees-lead-by-grand-theft-auto-vi-fans-can-start-voting-now/">The Game Awards</a> opened every category to a public fan vote ahead of its December 10 show.</p>
+<p>The common thread is simple. <strong>People care more about an outcome they had a hand in.</strong> A viewer who voted for the hero to open the door will come back to see what was behind it.</p>
+
+<h2>What most guides to interactive stories get wrong</h2>
+<p>Search for help with this and you will mostly find two kinds of pages. One kind sells software that builds branching videos, where each viewer clicks their own way through. The other kind lists sticker tricks for a single Instagram Story.</p>
+<p>Both miss what makes this format work for an independent creator:</p>
+<ul>
+<li><strong>You do not need branches.</strong> A true branching story means writing and filming every path, including the ones nobody picks. Replica has a studio for that. You do not need one.</li>
+<li><strong>One shared vote beats many private paths.</strong> When everyone votes on the same turn, there is one result, one next chapter, and something for your whole audience to talk about.</li>
+<li><strong>The wait is part of the story.</strong> A day or two between the choice and the next part builds the same anticipation a cliffhanger does.</li>
+</ul>
+<p>So the method is this: tell the story in parts, end each part on a choice, let your audience vote, then make only the part that won. It is the choose-your-own-adventure idea, played together instead of alone.</p>
+
+<h2>Interactive story ideas you can start this week</h2>
+
+<h3>1. The fork in the road</h3>
+<p>The classic. Each part ends with your main character facing two or three options: take the job or stay, answer the phone or let it ring. The winning option opens the next part.</p>
+
+<h3>2. The mystery with a vote</h3>
+<p>Lay out a crime, a disappearance or a secret, and let your audience choose where the detective looks next: which suspect to question, which room to search. Every vote uncovers one clue. Near the end, ask who they think did it before you reveal the answer.</p>
+
+<h3>3. The character builder</h3>
+<p>Before the story starts, let your audience shape the lead. Show two or three sketches, outfits or names and let people choose. People root for a character they helped create.</p>
+
+<h3>4. The dilemma</h3>
+<p>Put your character in a spot with no easy answer, such as telling a hard truth or keeping a friend's secret, and let the audience decide. Ask people to say why they chose what they did. The reasons are often as interesting as the result.</p>
+
+<h3>5. The world map</h3>
+<p>For fantasy, science fiction and travel stories. Show a map or a set of locations and let the audience pick where the story goes next. You only write the places they send you to.</p>
+
+<h3>6. The dialogue choice</h3>
+<p>Borrowed from video games. Pause on a tense conversation and offer three lines your character could say next. The fun is in watching one line change the whole scene.</p>
+
+<h3>7. The real-life story</h3>
+<p>Your story does not have to be fiction. A day out, a trip or a project can be told the same way: your audience picks the route, the meal or the next stop, and you live out what they chose. If you want to turn this into a regular show, our <a href="/articles/content-series-ideas">content series ideas</a> can help.</p>
+
+<h3>8. The ending vote</h3>
+<p>Tell the whole story yourself and hand over only the final turn. Offer two endings you would be proud of and make the one the audience picks. It is the lightest version on this list, and a good first try.</p>
+
+<h2>How to plan an interactive story without getting lost</h2>
+<ul>
+<li><strong>Know your ending, or at least your last scene.</strong> Decide roughly where the story lands before you begin. The audience chooses the road, and you make sure it arrives somewhere.</li>
+<li><strong>Plan one turn ahead, not the whole tree.</strong> Sketch what each current option would lead to, then write only the winner in full.</li>
+<li><strong>Offer two or three options per turn.</strong> Enough for a real choice, few enough to decide in seconds.</li>
+<li><strong>Make every option one you want to write.</strong> If you are hoping one choice loses, replace it.</li>
+<li><strong>Set a deadline and keep the gaps short.</strong> Close each vote at a set time and post the next part soon after, while people still remember the question.</li>
+<li><strong>Open each part with the result.</strong> One line, "you sent her through the red door", catches up new readers and rewards the people who voted.</li>
+<li><strong>Keep it short.</strong> Five to seven parts is plenty for a first story. Finishing matters more than length.</li>
+</ul>
+<p>For more on asking questions that people answer, see our guide on <a href="/articles/crowdsource-content-ideas-from-audience">how to crowdsource content ideas from your audience</a>.</p>
+
+<h2>Where CrowdDirecting fits</h2>
+<p>Every format above works the same way: you write the story, you frame one choice, your audience makes the call, and you follow through. That way of working has a name.</p>
+<p>CrowdDirecting is a new creative format where audiences don't just consume — they help direct what happens next.</p>
+<p>The creator remains the director — the crowd becomes part of the creative energy. You are still the author. Your audience steers one moment at a time.</p>
+<p>On <a href="https://multimuse.com">MultiMuse</a>, each turn of the story can be its own post. You post a CrowdCall — your audience CrowdDirects it. Each option can be a photo or a video, so you can show both doors before anyone picks one. The vote runs on a timed countdown, people can add their take alongside their vote, and the result is revealed when the vote closes and stays up. You can share a CrowdCall as a link, and people can vote on the web without downloading the app. MultiMuse is free on the App Store and Google Play.</p>
+<p>For more formats built on the same idea, see <a href="/articles/interactive-content-ideas">15 interactive content ideas that turn followers into participants</a>.</p>
+
+<h2>Frequently asked questions</h2>
+
+<h3>What is an interactive story?</h3>
+<p>An interactive story is one where the audience makes choices that change what happens. That can mean each person clicking through their own path, or a whole audience voting together on the next turn of a story told in parts.</p>
+
+<h3>How do you make an interactive story on social media?</h3>
+<p>Tell the story in short parts and end each one on a clear choice with two or three options. Let your followers vote, close the vote at a set time, and open the next part with what they chose. You only need to make the path that wins.</p>
+
+<h3>Do I need special software to make an interactive story?</h3>
+<p>No. Branching video tools exist, but they are built for stories where every viewer takes a separate path. If your audience votes together, all you need is a way to post each part, a way to collect votes, and a deadline.</p>
+
+    `,
+  },
+  {
     slug: 'year-in-review-content-ideas',
     title: 'Year in Review Content Ideas Your Audience Helps Make',
     excerpt:
